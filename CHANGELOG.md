@@ -4,7 +4,7 @@ Newest first. Versions follow [semantic versioning](https://semver.org).
 
 ## 1.0.0, 28 December 2026
 
-The first public version. It's beta.2 with a new number, after beta.2 had its evening on the Brick Pro.
+The first one for everybody. It's beta.2 with a new number, because beta.2 had its evening on the Brick Pro and behaved.
 
 | Kind | Change |
 |---|---|

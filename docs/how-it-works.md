@@ -32,6 +32,23 @@ flowchart LR
 6. Three lines go into `.userdata/tg5040/auto.sh`, between two marks. NX Redux runs that file at every start and its updates leave it alone. Whatever else is in the file stays where it was.
 7. The report goes into NX Compat's folder on the card, `.userdata/tg5040/nx-compat`, and not to the logs. NX Redux keeps those in memory and forgets them, unless Debug logging is on. The first version learned that on the console.
 
+## What it changes on the card
+
+While it's on, NX Redux's folders show up a second time under `.system/tg5040`. That view is gone at every shutdown and comes back at every start, thanks to three lines in a file called `auto.sh`. Four small files go into NX Redux's folders. A note of what was added and a short report go into `.userdata/tg5040/nx-compat`.
+
+## The numbers
+
+| What | Value | How it was measured |
+|---|---|---|
+| Paks looked at | 155 | 149 from NextUI's Pak Store and six straight from GitHub, all made for this console, 11 December 2026 |
+| Should run with NX Compat | 66 | Every file of every pak was read and compared with NX Redux 2.5.1 |
+| Should run as they are | 63 | The same reading |
+| Built into NX Redux already | 19 | Same name as something NX Redux ships |
+| Should run in part, or better left out | 5 and 2 | The same reading |
+| Opened on a real Brick Pro | 21 | 27 December 2026. Three close without NX Compat and open with it. Nine open either way, and seven more gave no trouble. UIPod doesn't open, and ClassicPod closes when it should play music |
+| Files it adds to NX Redux's folders | 4 | Two scripts, and one font under two names |
+| Checks on the pretend card | 41 of 41 pass | `tests/test-compat.sh`, 27 December 2026 |
+
 ## Run the tests
 
 ```bash

@@ -1,12 +1,14 @@
 # Install NX Compat
 
+This one is mostly dragging a folder onto a card. Everything here can be undone, and further down it says how.
+
 ## Before you start
 
 | You need | Why | Where |
 |---|---|---|
 | A TrimUI Brick Pro with NX Redux 2.5.1 | NX Compat looks for NX Redux first and does nothing on any other system | [nxredux.com](https://nxredux.com) |
 | A computer that can read the console's SD card | The pak goes onto the card by hand | A card reader does it |
-| Room for a copy of the whole card | It's your way back | A folder on your computer |
+| Room for a copy of the whole card | If I got something wrong, that's your way back | A folder on your computer |
 
 ## Install
 
@@ -21,7 +23,7 @@ It stays on from here, through every restart, until you open it again.
 
 ## Check that it works
 
-Pick a pak that used to close again before it opened. If it stays open now, that's the whole test.
+Pick a pak that used to slam the door on you. If it stays open now, that's the whole test.
 
 For a written answer, put the card into your computer and open `.userdata/tg5040/nx-compat/status.txt`. NX Compat writes it when you turn it on, and again at every start. On a Mac, press Command, Shift and the full stop in Finder to see folders that begin with a dot.
 
@@ -32,7 +34,7 @@ For a written answer, put the card into your computer and open `.userdata/tg5040
 An Android app carries a signature. A pak is a plain folder of scripts and can't. So there's a fingerprint: 64 letters and numbers that fit this one file and no other. It's in `SHA256SUMS.txt` on the [releases page](https://github.com/triplepoint-one/nxredux-compat-pak/releases), and GitHub shows its own count beside the zip.
 
 1. Download `SHA256SUMS.txt` into the same folder as the zip.
-2. In a terminal, in that folder, let the computer compare the two:
+2. Open a terminal in that folder. On a Mac, that's the app called Terminal: type `cd` and a space, drag the folder into its window and press Return. Then let the computer compare the two:
 
 ```bash
 shasum -a 256 -c SHA256SUMS.txt

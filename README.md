@@ -5,94 +5,87 @@
   </picture>
 </p>
 
-I'm just another engineer who wanted a quiet evening with a handheld. People have made more than 150 add-ons for mine, called paks, and they made them for NextUI. I run NX Redux, a cousin that keeps its files one drawer higher. So a lot of paks open the usual drawer and find nothing. Some look in the next one, some make do without, and some leave without saying goodbye.
+People have made more than 150 add-ons for this console. They call them paks, and they made them for NextUI. I run NX Redux, where things live in a different drawer. So some paks open the usual drawer, find nothing and leave without a word. Rude, but I get it. NX Compat shows them the right one.
 
 | Version | Runs on | Needs | Licence | State |
 |---|---|---|---|---|
-| 1.0.0, 28 December 2026 | TrimUI Brick Pro with NX Redux 2.5.1 | A computer that can read the console's SD card | [GPL-3.0](LICENSE) | Tested on a Brick Pro. [What was tested where](docs/limits.md) |
+| 1.0.0, 28 December 2026 | TrimUI Brick Pro with NX Redux 2.5.1 | A computer that can read its SD card | [GPL-3.0](LICENSE) | Tested on my Brick Pro. [What I tried](docs/limits.md) |
 
 <p align="center">
   <img src="docs/media/01-four-paks-four-answers.gif" alt="A terminal checks four invented paks. One is already built in, one should run with NX Compat, one runs in part and one runs as it is" width="880">
 </p>
-<p align="center"><em>It asks before the pak gets on the card. Four invented paks, four honest answers.</em></p>
+<p align="center"><em>It has an opinion on every pak before you copy it. These four are made up.</em></p>
 
 ## What it does
 
-**The paks find their files.** NX Compat shows NX Redux's folders a second time, at the address the paks know from NextUI. Of the 155 paks I went through, 66 look for something there, or for one of the small files that come with it.
+**Press A once, and the paks find their stuff.** I went through 155 of them, and 66 go looking in NextUI's drawers. With NX Compat on, those drawers are there.
 
-**Nothing in NX Redux gets overwritten.** The second address can only be read. Two small scripts and a font are added where they're missing, and that's all it brings.
+**Your NX Redux stays your NX Redux.** The paks get a second door into its folders. They can look in, and they can't touch anything. All NX Compat brings along is four small files that were missing.
 
-**One press turns it on, the next one turns it off.** Off takes back exactly what it added. It compares fingerprints first, in case somebody else has changed a file since.
+**Press A again and it's gone.** It takes back exactly what it brought.
 
 | | |
 |---|---|
 | ![Seven rows. On the left the folders in .system/tg5040 where the paks look, on the right the same folders in .system where NX Redux keeps them](docs/media/02-same-files-second-address.png) | ![A terminal with the last of the checks on the pretend card. Each one is marked ok, and under them it says all passed](docs/media/03-checks-on-a-pretend-card.png) |
-| Same files, second address. | 41 checks on a pretend card, before the real one got its turn. |
+| Same drawers, two doors. | 41 checks on a pretend card, before the real one got its turn. |
 
-**It's still there after a restart.** NX Redux runs it again at every start. It's also built to survive an NX Redux update, which empties those folders, but so far only a pretend card has been through one.
+**Turn it on and forget about it.** It's still there after a restart. It should survive an NX Redux update as well, but so far only my pretend card has been through one.
 
-**It tells you before you copy anything.** `check-pak.py` reads a pak on your computer and says whether it should run, and what's in the way if it shouldn't.
+**Not sure about a pak? Ask first.** There's a little checker for your computer. Show it a pak and it says whether that's going to work, and what's in the way if it isn't.
 
-**All 155 paks are sorted already.** [The list](docs/compatibility.md) says which should run as they are, which should run with NX Compat, and which two to leave where they are. 21 of them have been opened on a real console.
+**Or don't bother, I've sorted all 155.** [The list](docs/compatibility.md) says which ones should just run, which ones want NX Compat, and which two to leave where they are. 21 of them I've opened on the real thing.
 
-**It fetches a first set for you.** One script downloads [22 paks](docs/starter-set.md) from their authors, checks every file and lays them out the way the card wants them.
+**Empty Tools menu? Have a starter pack.** One script gets [22 paks](docs/starter-set.md) straight from the people who made them and lays them out, ready for your card.
 
-Everything it can do, with pictures: [features](docs/features.md).
+More of this, with pictures: [features](docs/features.md).
 
 ## Get it running
 
-You need a TrimUI Brick Pro with NX Redux 2.5.1, its SD card, and a computer that can read the card.
+No cable and no commands. You need the console's SD card and a computer that can read it.
 
-1. Copy the whole card to your computer. That's your way back.
+1. Copy the whole card to your computer first. Boring, I know. Do it anyway.
 2. Download `NX-Compat-1.0.0.zip` from the [releases page](https://github.com/triplepoint-one/nxredux-compat-pak/releases) and unpack it.
-3. Put the folder `NX Compat.pak` into `Tools/tg5040` on the card. Make that folder if it isn't there.
-4. Put the card back, open Tools on the console and press A on NX Compat. It answers "NX Compat on".
-5. Open the pak that never started.
+3. Put the folder `NX Compat.pak` into `Tools/tg5040` on the card. If there's no such folder, make one.
+4. Card back in, console on, open Tools and press A on NX Compat. It says "NX Compat on".
+5. Open the pak that never wanted to start. Say hello from me.
 
-The long version, with updates and how to remove it again: [install](docs/install.md).
+The slow version, also with how to check the download and how to undo it all: [install](docs/install.md).
 
 ## Try these first
 
-| Do this | What comes back |
+| Do this | What you get |
 |---|---|
-| On the console, open Tailscale, then NX Compat, then Tailscale again | It closes at once, and after NX Compat it stays open |
-| On your computer, run `python3 tools/check-pak.py tests/example-paks/*.pak` | Four invented paks, and a reason for every answer |
-| On your computer, run `sh tools/fetch-paks.sh` | A folder with 22 paks, ready to copy. It's a 375 MB download, so put the kettle on |
+| Open Tailscale, then NX Compat, then Tailscale again | The first time it slams the door. The second time it stays |
+| On your computer, run `python3 tools/check-pak.py tests/example-paks/*.pak` | Four invented paks and four straight answers |
+| On your computer, run `sh tools/fetch-paks.sh` | The starter pack. It's a 375 MB download, so put the kettle on |
+
+The two for the computer live in this repository, so download it first. The green Code button does that.
 
 ## The numbers
 
-| What | Value | How it was measured |
-|---|---|---|
-| Paks looked at | 155 | 149 from NextUI's Pak Store and six straight from GitHub, all made for this console, 11 December 2026 |
-| Should run with NX Compat | 66 | Every file of every pak was read and compared with NX Redux 2.5.1 |
-| Should run as they are | 63 | The same reading |
-| Built into NX Redux already | 19 | Same name as something NX Redux ships |
-| Should run in part, or better left out | 5 and 2 | The same reading |
-| Opened on a real Brick Pro | 21 | 27 December 2026. Three close without NX Compat and open with it. Nine open either way, and seven more gave no trouble. UIPod doesn't open, and ClassicPod closes when it should play music |
-| Files it adds to NX Redux's folders | 4 | Two scripts, and one font under two names |
-| Checks on the pretend card | 41 of 41 pass | `tests/test-compat.sh`, 27 December 2026 |
+Of the 155 paks, 66 should run with NX Compat and 63 never needed any help. 19 are built into NX Redux already, five run in part, and two are better left at home. I counted twice. [The careful version](docs/how-it-works.md#the-numbers) says how.
 
 ## What it can't do
 
-It isn't every pak's last hope. Nine of the 66 open without it, and I've watched them do it. NX Redux has also put the missing font back for its next version, which should settle 21 more. [The list](docs/compatibility.md#what-they-do-without-nx-compat) says how I know.
+**It can't save everybody.** UIPod gives itself three seconds to start, and on NX Redux that's never enough, NX Compat or no NX Compat.
 
-It can't cure everything. UIPod gives itself three seconds to start, which isn't enough here, with or without NX Compat.
+**"Should run" is an educated guess.** I read what's inside every pak, but 134 of the 155 haven't been opened on a console yet. Whether one is any fun, you'll have to find out.
 
-Five paks want to be called before a game, after a game or around sleep. NX Redux doesn't make those calls, so that part of them stays quiet. [The list](docs/compatibility.md) names them.
+**Some paks didn't need me at all.** Nine of the 66 open without it. The next NX Redux also brings back a font that went missing, and that should sort out 21 more. I'm happy for them.
 
-"Should run" comes from reading a pak. 134 of the 155 haven't been opened on a console. Whether one has a fault that has nothing to do with folders, or is any fun, you find out yourself.
+**Five paks stay a little quiet.** They're waiting for a tap on the shoulder before a game, after a game or around bedtime, and NX Redux doesn't tap. [The list](docs/compatibility.md) names them.
 
-RetroRead and WiliWili want an old library that isn't in the download. [The install page](docs/install.md#two-paks-need-one-more-thing) shows how to build it in.
+**RetroRead and WiliWili want one more file.** It's old enough that I'd rather not hand it out. [Here's how to add it](docs/install.md#two-paks-need-one-more-thing).
 
-The full table of what was tested where: [limits](docs/limits.md).
+What I tried on the real thing, and what I didn't: [the honest list](docs/limits.md).
 
 ## What it changes on your console
 
-While it's on, NX Redux's folders show up a second time under `.system/tg5040`. That view is gone at every shutdown and comes back at every start, thanks to three lines in a file called `auto.sh`. Four small files go into NX Redux's folders. A note of what was added and a short report go into `.userdata/tg5040/nx-compat`. It never goes online, and it doesn't touch games, saves or settings. Turn it off and the card is as it was before.
+A second door to NX Redux's folders, four small files, and a note on the card that says what's going on. It never goes online, and it keeps its hands off your games, your saves and your settings. Turn it off and the card is as it was before. For the names of everything it touches, see [how it works](docs/how-it-works.md#what-it-changes-on-the-card).
 
 ## How it's made
 
-Two shell scripts do the work on the console. Two more scripts and a small Python program stay on your computer. The drawing is in [how it works](docs/how-it-works.md).
+Two small scripts on the console, and a few more for your computer. The drawing, for people who like drawings, is in [how it works](docs/how-it-works.md).
 
 Made by Rohan Vimal at [Triple Point](https://triplepoint.one). The code was developed with Claude, who has now read more folder names than anyone should.
 
@@ -103,7 +96,7 @@ These people did the hard parts. I moved a few signposts.
 | Who | What for |
 |---|---|
 | Mohammad Syuhada ([@mohammadsyuhada](https://github.com/mohammadsyuhada)) and everybody behind [NX Redux](https://github.com/nx-redux) | The system all of this runs on |
-| [LoveRetro](https://github.com/LoveRetro) and everybody behind [NextUI](https://github.com/LoveRetro/NextUI) | The home of the paks, and the two helper scripts |
+| [LoveRetro](https://github.com/LoveRetro) and everybody behind [NextUI](https://github.com/LoveRetro/NextUI) | The home of the paks, and two of the four small files |
 | Shaun Inman ([@shauninman](https://github.com/shauninman)) | [MinUI](https://github.com/shauninman/MinUI), where both of them began |
 | The authors of the 155 paks | Evenings they could have spent playing. [The list](docs/compatibility.md) has their names |
 | George Triantafyllakos | BPreplay, the font many paks write in |
