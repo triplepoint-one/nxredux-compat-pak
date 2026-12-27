@@ -39,6 +39,18 @@ People have made more than 150 add-ons for this console. They call them paks, an
 
 More of this, with pictures: [features](docs/features.md).
 
+## How we got here
+
+It started with a video. [Why I LOVE NextUI](https://youtu.be/xA9XntRZfr4) by Adin Walls is 38 minutes long, and it got me hooked. Go and watch it, I'll wait.
+
+So I liked [NextUI](https://github.com/LoveRetro/NextUI) first, and for what it is: small, calm, and full of paks by people who clearly don't sleep.
+
+Then came [NX Redux](https://nxredux.com). It grew out of NextUI, it can do more, and it also runs on my other handheld, the one with Android. Same look and same feel on both, and [Device Sync](https://nxredux.com/handheld/apps/device-sync/) can carry your saves from one to the other. That's why I picked it.
+
+It left one gap. The paks were made for NextUI's folders, and some of them stayed shut. Doing without them was one way out. This is the other. Now nothing feels missing, and that was the whole idea.
+
+What the other handheld was missing is [a story of its own](https://github.com/triplepoint-one/nxredux-mobile-extras#how-we-got-here), with more apps in it.
+
 ## Get it running
 
 No cable and no commands. You need the console's SD card and a computer that can read it.
@@ -50,6 +62,8 @@ No cable and no commands. You need the console's SD card and a computer that can
 5. Open the pak that never wanted to start. Say hello from me.
 
 The slow version, also with how to check the download and how to undo it all: [install](docs/install.md).
+
+Got a game that crawls? That's not a pak problem, but I've been there. [What helped on mine](docs/heavy-games.md).
 
 ## Try these first
 
@@ -98,6 +112,7 @@ These people did the hard parts. I moved a few signposts.
 | Mohammad Syuhada ([@mohammadsyuhada](https://github.com/mohammadsyuhada)) and everybody behind [NX Redux](https://github.com/nx-redux) | The system all of this runs on |
 | [LoveRetro](https://github.com/LoveRetro) and everybody behind [NextUI](https://github.com/LoveRetro/NextUI) | The home of the paks, and two of the four small files |
 | Shaun Inman ([@shauninman](https://github.com/shauninman)) | [MinUI](https://github.com/shauninman/MinUI), where both of them began |
+| [Adin Walls](https://www.youtube.com/@adinwalls) on YouTube | [The video](https://youtu.be/xA9XntRZfr4) that got me hooked. Not to blame for anything that came after |
 | The authors of the 155 paks | Evenings they could have spent playing. [The list](docs/compatibility.md) has their names |
 | George Triantafyllakos | BPreplay, the font many paks write in |
 | Alfredo Marco Pradil ([@marcologous](https://github.com/marcologous)) | [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk), the lettering in the banner |
