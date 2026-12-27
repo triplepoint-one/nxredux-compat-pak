@@ -1,0 +1,156 @@
+verdict	opened on a Brick Pro with NX Redux 2.5.1	pak	kind	category	version	author	why	repository
+Should run with NX Compat	Closes at once without NX Compat, opens with it	Aesthetics	Tool	Customization	v1.1.0	redria7	Looks at NextUI's address (/bin/nextval.elf, /bin/suspend)	https://github.com/redria7/nextui-aesthetics
+Should run with NX Compat	Opens without NX Compat	Brick Controller	Tool	Miscellaneous Tools	v1.2.0	Brick Controller contributors	Looks at NextUI's address (/bin/nextval.elf, /bin/syncsettings.elf, /etc/bluetooth)	https://github.com/aaaldo/brick-controller
+Should run with NX Compat	Opens without NX Compat	Central Scrutinizer	Tool	ROM Management/File Management/Miscellaneous Tools	v0.3.0	helaas	Looks at NextUI's address (/res/font.ttf)	https://github.com/Helaas/nextui-CentralScrutinizer-pak
+Should run with NX Compat	Not tried yet	Cheat Manager	Tool	ROM Management	v1.2.0	Thomas Fournier	Looks for theme and power button files at NextUI's address (gabagool toolkit)	https://github.com/tfournier/nextui-cheat-manager
+Should run with NX Compat	Not tried yet	CheevoScraper	Tool	ROM Management/Miscellaneous Tools	v1.1.0	SerPbone	Looks for theme and power button files at NextUI's address (gabagool toolkit)	https://github.com/Pobega/nextui-cheevoscraper-pak
+Should run with NX Compat	Closes at once without NX Compat, opens with it	Cloud Backups	Tool	File Management	2.0.2	ben16w	Writes in the BPreplay font	https://github.com/ben16w/minui-cloud-backups
+Should run with NX Compat	Not tried yet	Collections Editor	Tool	ROM Management	0.2.0	Cuteseal	Writes in the BPreplay font	https://github.com/laesetuc/minui-collections-editor
+Should run with NX Compat	Not tried yet	DC-DEADCAST	Emulator	Emulators	1.3.0	tyrannotorus	Looks at NextUI's address (/bin)	https://github.com/tyrannotorus/emulator-dreamcast-deadcast
+Should run with NX Compat	Not tried yet	Developer	Tool	Developer Tools	0.11.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-developer-pak
+Should run with NX Compat	Not tried yet	DotClean	Tool	System	0.2.0	Cuteseal	Writes in the BPreplay font	https://github.com/laesetuc/minui-dotclean-pak
+Should run with NX Compat	Not tried yet	DSP	Emulator	Emulators	0.3.0	josegonzalez	Looks at NextUI's address (/lib)	https://github.com/josegonzalez/minui-nintendo-dsperate-pak
+Should run with NX Compat	Not tried yet	EASYRPG	Emulator	Emulators	v1.2.1	KrutzOtrem	Looks at NextUI's address (/bin/unzip)	https://github.com/KrutzOtrem/nextui-easyrpg
+Should run with NX Compat	Not tried yet	Favorites	Tool	ROM Management	1.0.2	ben16w	Writes in the BPreplay font	https://github.com/ben16w/minui-favorites
+Should run with NX Compat	Opens without NX Compat	Fontleroy	Tool	Customization	v0.2.0	Eric Reinsmidt	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ericreinsmidt/nextui-fontleroy
+Should run with NX Compat	Not tried yet	FTP Server	Tool	File Management	0.7.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-sftpgo-server-pak
+Should run with NX Compat	Not tried yet	FTP Server	Tool	File Management	0.4.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-ftpserver-pak
+Should run with NX Compat	Not tried yet	Fugazi	Tool	Miscellaneous Tools	v0.2.0	Eric Reinsmidt	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ericreinsmidt/nextui-fugazi
+Should run with NX Compat	Not tried yet	Fuhgeddaboudit	Tool	Miscellaneous Tools	v0.3.0	Eric Reinsmidt	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ericreinsmidt/nextui-fuhgeddaboudit
+Should run with NX Compat	Not tried yet	Game Manager	Tool	ROM Management	v2.9.0	K-Wall & redria7	Looks for theme and power button files at NextUI's address (gabagool toolkit)	https://github.com/BrandonKowalski/nextui-game-manager
+Should run with NX Compat	Not tried yet	Gift Code	Tool	Miscellaneous Tools	v1.0.0	Dalexanco	Looks at NextUI's address (/bin/suspend, /paks)	https://github.com/dalexanco/nextui-gift-code
+Should run with NX Compat	Not tried yet	Goblin Link	Tool	Developer Tools	v0.1.1	travis-mcdevitt	Looks at NextUI's address (/bin/run_hooks.sh); starts something when the console starts (boot.d)	https://github.com/travis-mcdevitt/goblin-link
+Should run with NX Compat	Not tried yet	Grout	Tool	ROM Management	v5.4.1 build 0	The RomM Team	Looks for theme and power button files at NextUI's address (gabagool toolkit)	https://github.com/rommapp/grout
+Should run with NX Compat	Not tried yet	GW_MAME	Emulator	Emulators	v0.2.0	alex	Looks at NextUI's address (/bin/syncsettings.elf)	https://github.com/usasha/nextui-gw-mame-pak
+Should run with NX Compat	Not tried yet	HTTP Filebrowser	Tool	File Management	0.10.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-filebrowser-pak
+Should run with NX Compat	Not tried yet	HTTP Server	Tool	File Management	0.11.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-dufs-server-pak
+Should run with NX Compat	Not tried yet	J2ME	Emulator	Emulators	v1.6.2	FreeJ2ME-Plus & Reesque	Writes in the BPreplay font	https://github.com/reesque/J2ME-Pak
+Should run with NX Compat	Not tried yet	Joe's Calibrage	Tool	System	v0.2.0	Helaas	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/Helaas/nextui-Joe-s-Calibrage-pak
+Should run with NX Compat	Not tried yet	LED'oh!	Tool	Customization	v0.7.0	Eric Reinsmidt	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ericreinsmidt/nextui-ledoh
+Should run with NX Compat	Not tried yet	M3U Manager	Tool	ROM Management	0.3.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-m3u-manager-pak
+Should run with NX Compat	Not tried yet	Map.txt Generator	Tool	ROM Management	0.3.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-map-txt-generator-pak
+Should run with NX Compat	Opens without NX Compat	Moonlight	Tool	Streaming Game Clients	v0.1.0	richieszemeredi	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/richieszemeredi/nextui-moonlight-pak
+Should run with NX Compat	Not tried yet	NativeSSH	Tool	File Management	v2.2.0	Helaas	Looks at NextUI's address (/res/font.ttf)	https://github.com/Helaas/nextui-nativessh-pak
+Should run with NX Compat	Not tried yet	Navidrome	Tool	Media	v0.1.0	AntonyKor	Looks at NextUI's address (/bin/suspend, /etc/bluetooth, /etc/wifi, /paks, /shaders)	https://github.com/AntonyKor/navidrome-client-pak
+Should run with NX Compat	Opens without NX Compat	NextFeed	Tool	Media	v1.3.0	Eric Reinsmidt	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ericreinsmidt/nextui-rss-reader
+Should run with NX Compat	Opens without NX Compat	Nimbus	Tool	Miscellaneous Tools	v1.2.0	Eric Reinsmidt	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ericreinsmidt/nextui-nimbus
+Should run with NX Compat	Not tried yet	Pak Store	Tool	Not given	v4.3.0	The NextUI Community	Looks for theme and power button files at NextUI's address (gabagool toolkit). Its shelves are stocked for NextUI, so look a pak up in this list before you install it	https://github.com/LoveRetro/nextui-pak-store
+Should run with NX Compat	Not tried yet	Plex Music	Tool	Media	1.0.31	Thwonp	Looks at NextUI's address (/bin/suspend, /etc/bluetooth, /etc/wifi, /paks, /shaders)	https://github.com/thwonp/PlexMusicPak
+Should run with NX Compat	Not tried yet	Pokemon Manager	Tool	ROM Management	v0.2.60	ProClifo	Looks at NextUI's address (/bin/suspend, /etc/bluetooth, /etc/wifi, /paks, /shaders)	https://github.com/ProClifo/NextUI-Pokemon-Manager
+Should run with NX Compat	Not tried yet	PRGC Tracker	Tool	ROM Management/Miscellaneous Tools	v1.0.0	jakesearle	Runs NextUI's hook runner (run_hooks.sh), which NX Compat brings; looks at NextUI's address (/res/font.ttf)	https://github.com/jakesearle/nextui-play-retro-games-club
+Should run with NX Compat	Not tried yet	PS-DEADSTATION-1	Emulator	Emulators	1.0.2	tyrannotorus	Looks at NextUI's address (/bin)	https://github.com/tyrannotorus/emulator-deadstation-1
+Should run with NX Compat	Not tried yet	RA Explorer	Tool	Miscellaneous Tools	v1.3.0	theadurn	Looks at NextUI's address (/res/font.ttf)	https://github.com/apommel/nextui-ra-explorer
+Should run with NX Compat	Not tried yet	Random Game	Tool	Miscellaneous Tools	0.7.0	josegonzalez	Looks at NextUI's address (/paks/Emus); writes in the BPreplay font	https://github.com/josegonzalez/minui-random-game-pak
+Should run with NX Compat	Not tried yet	ReminisLink	Tool	ROM Management/File Management	v1.1.0	Thomas Fournier	Looks for theme and power button files at NextUI's address (gabagool toolkit)	https://github.com/tfournier/ReminisLink
+Should run with NX Compat	Not tried yet	Remote Terminal	Tool	Developer Tools	0.9.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-remote-terminal-pak
+Should run with NX Compat	Not tried yet	Report	Tool	Developer Tools	0.11.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-report-pak
+Should run with NX Compat	Not tried yet	RetroArch Core Saves	Tool	File Management/Miscellaneous Tools	0.7.1	bmpriest	Looks at NextUI's address; writes in the BPreplay font; starts something when the console starts (boot.d)	https://github.com/bmpriest/nextui-retroarch-core-saves-pak
+Should run with NX Compat	Not tried yet	RetroRead	Tool	Media	v0.5.4	expkzb	Wants libcrypto.so.1.1, which has to be built into NX Compat first	https://github.com/expkzb/RetroRead-Pak
+Should run with NX Compat	Not tried yet	Rom Inspector	Tool	ROM Management/File Management	V1.1.0	Gabrielpsp	Writes in the BPreplay font	https://github.com/gabrielpsp/Rom-Inspector-pak
+Should run with NX Compat	Not tried yet	Romoogle	Tool	ROM Management	v1.0.0	mattcarvercom	Looks at NextUI's address (/bin/suspend, /etc/bluetooth, /etc/wifi, /paks, /paks/Emus, /shaders)	https://github.com/mattcarvercom/romoogle
+Should run with NX Compat	Not tried yet	ScrapeGoat	Tool	ROM Management/Media	v2.3.0	Helaas	Looks at NextUI's address (/res/font.ttf)	https://github.com/Helaas/nextui-scrapegoat-pak
+Should run with NX Compat	Not tried yet	Search	Tool	ROM Management	0.5.0	Cuteseal	Looks at NextUI's address (/paks/Emus); writes in the BPreplay font	https://github.com/laesetuc/minui-search-pak
+Should run with NX Compat	Not tried yet	Shader Installer	Tool	Miscellaneous Tools	v1.0.1	SkyWalker541	Writes in the BPreplay font	https://github.com/SkyWalker541/NextUI-Shader-Installer-Pak
+Should run with NX Compat	Opens without NX Compat	Shaper	Tool	Customization	v1.0.1	icore	Looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/icoreee/nextui-shaper-pak
+Should run with NX Compat	Opens without NX Compat. Only MP3s from its import folder, and it freezes on Y when there are no songs	SideB	Tool	Media	v1.2.2	CharlexH	Looks at NextUI's address (/bin/suspend)	https://github.com/CharlexH/SideB
+Should run with NX Compat	Not tried yet	Simple Mode	Tool	Miscellaneous Tools	0.5.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-simple-mode-pak
+Should run with NX Compat	Not tried yet	Slotlike	Tool	ROM Management/System/Media/Customization	v2.0.2	SerPbone	Runs NextUI's hook runner (run_hooks.sh), which NX Compat brings	https://github.com/Pobega/nextui-slotlike-pak
+Should run with NX Compat	Not tried yet	SSH Server	Tool	File Management	0.9.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-dropbear-server-pak
+Should run with NX Compat	Not tried yet	Swap	Tool	System	v0.1.0	Carroarmato0	Looks for theme and power button files at NextUI's address (gabagool toolkit); starts something when the console starts (boot.d)	https://github.com/carroarmato0/NextUI-Swap-Pak
+Should run with NX Compat	Not tried yet	Syncthing	Tool	File Management	0.10.0	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-syncthing-pak
+Should run with NX Compat	Closes at once without NX Compat, opens with it	Tailscale	Tool	Developer Tools/Miscellaneous Tools	2.0.0	ben16w	Writes in the BPreplay font	https://github.com/ben16w/minui-tailscale
+Should run with NX Compat	Not tried yet	Terminal	Tool	Developer Tools	0.10.1	josegonzalez	Writes in the BPreplay font	https://github.com/josegonzalez/minui-terminal-pak
+Should run with NX Compat	Not tried yet	ThorTracker	Tool	Media	v1.3.5	esko997	Looks at NextUI's address	https://github.com/esko997/thortracker
+Should run with NX Compat	Opens without NX Compat	Trimpod Classic	Tool	Media	v1.1.1	tyrannotorus	Looks at NextUI's address	https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak
+Should run with NX Compat	Not tried yet	Tuner	Tool	Media	v1.8.0	evolver79	Looks at NextUI's address	https://github.com/evolver79/nextui-tuner-pak
+Should run with NX Compat	Doesn't open, with or without NX Compat. It gives itself three seconds to start	UIPod	Tool	Media	v0.13.4	famiclone	Looks at NextUI's address	https://github.com/famiclone/UIPod
+Should run with NX Compat	Not tried yet	WiliWili	Tool	Media	v1.6.0	xfangfang & dragonflylee	Wants libcrypto.so.1.1, which has to be built into NX Compat first	https://github.com/Majirefy/nextui-wiliwili
+Should run as it is	Not tried yet	3DO	Emulator	Emulators	v1.1.0	Dominick Vaccaro	Nothing NextUI-only found	https://github.com/dominickvaccaro/nextui-opera-3do
+Should run as it is	Not tried yet	8bit-Numera	Tool	Miscellaneous Tools	v1.0.0	Naveen Siva Gurumohanram	Nothing NextUI-only found	https://github.com/naveensiva/Trimui-8bit-Numera
+Should run as it is	Not tried yet	A800	Emulator	Emulators	v0.4.2	KrutzOtrem	Nothing NextUI-only found	https://github.com/KrutzOtrem/nextui-a800
+Should run as it is	Not tried yet	Ambience	Tool	Media	v0.1.0	calmery	Nothing NextUI-only found	https://github.com/calmery/Ambience.pak
+Should run as it is	Not tried yet	ARDENS	Emulator	Emulators	0.2.0	Alex Mayer	Nothing NextUI-only found	https://github.com/amayer5125/nextui-arduboy-pak
+Should run as it is	Not tried yet	arqGBA	Emulator	Emulators	v1.2.0	bmpriest	Nothing NextUI-only found	https://github.com/bmpriest/nextui-arqgba-pak
+Should run as it is	Not tried yet	BMO	Tool	Miscellaneous Tools	v1.0.1	Carroarmato0	Nothing NextUI-only found	https://github.com/carroarmato0/nextui-bmo-pak
+Should run as it is	Opens, tried with NX Compat on	Boombrick	Tool	Media	v0.7.1	ujjwal313	Nothing NextUI-only found	https://github.com/ujjwal313/boombrick
+Should run as it is	Not tried yet	BRIXEQ	Tool	Miscellaneous Tools/Media	v1.9.0	boorch (Bruce Menace/Cometary Trails)	Nothing NextUI-only found	https://github.com/boorch/brixeq-pak
+Should run as it is	Not tried yet	ChooChooTracker	Tool	Media	v1.0.27-beta	ChooChooTracker contributors	Nothing NextUI-only found	https://github.com/paiheulevrai/Choochootracker
+Should run as it is	Opens, and closes when it should play music	ClassicPod	Tool	Media	v1.0.1	thanhhaiwork1998	Nothing NextUI-only found	https://github.com/thanhhaiwork1998/ClassicPod
+Should run as it is	Not tried yet	DICE	Emulator	Emulators	v1.0.0	TSOLfan	Nothing NextUI-only found	https://github.com/tsolfan/dice-libretro-nextui
+Should run as it is	Not tried yet	DOOM	Emulator	Ports/Emulators	v1.0.0	Overflask	Nothing NextUI-only found	https://github.com/Overflask/woof-nextui
+Should run as it is	Not tried yet	Dronage Terminal	Tool	Miscellaneous Tools/Media	v3.5.1	boorch (Bruce Menace/Cometary Trails)	Nothing NextUI-only found	https://github.com/boorch/dronage-terminal-pak
+Should run as it is	Not tried yet	Dronage Zero	Tool	Miscellaneous Tools/Media	v3.5.1	boorch (Bruce Menace/Cometary Trails)	Nothing NextUI-only found	https://github.com/boorch/dronage-zero-pak
+Should run as it is	Not tried yet	EUCLIDTRACK	Tool	Miscellaneous Tools	v2.4.0	boorch (Bruce Menace/Cometary Trails)	Nothing NextUI-only found	https://github.com/boorch/euclidtrack-pak
+Should run as it is	Not tried yet	Favorite Toggle	Tool	ROM Management	v0.1.2	dennougorilla	Nothing NextUI-only found	https://github.com/dennougorilla/nextui-favorite-toggle
+Should run as it is	Not tried yet	Fireplace	Tool	Miscellaneous Tools	v1.0.0	Marice	Nothing NextUI-only found	https://github.com/Marice/nextui-fireplace-pak
+Should run as it is	Not tried yet	GAMATE	Emulator	Emulators	v1.0.0	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-gamate-pak
+Should run as it is	Not tried yet	GAMETANK	Emulator	Emulators	v1.0.1	SundownerSport	Nothing NextUI-only found	https://github.com/Sundownersport/nextui-gametank-pak
+Should run as it is	Not tried yet	GBUC	Emulator	Emulators	v1.0.1	Andrii Ivushkin	Nothing NextUI-only found	https://github.com/wil-low/nextui-gbuc-pak
+Should run as it is	Not tried yet	Grampus	Tool	Miscellaneous Tools/Media	v1.2.0	boorch (Bruce Menace/Cometary Trails)	Nothing NextUI-only found	https://github.com/boorch/grampus-pak
+Should run as it is	Not tried yet	GW	Emulator	Emulators	v1.0.3	Pawndev	Nothing NextUI-only found	https://github.com/pawndev/Game-Watch-NextUI
+Should run as it is	Not tried yet	INTV	Emulator	Emulators	v0.0.0	K2Retro2nd	Nothing NextUI-only found	https://github.com/K2Retro2nd/minui-intv-pak
+Should run as it is	Not tried yet	Itch-io	Tool	ROM Management	v1.1.1	Carroarmato0	Nothing NextUI-only found	https://github.com/carroarmato0/NextUI-Itchio-Pak
+Should run as it is	Not tried yet	JAGUAR	Emulator	Emulators	v1.1.0	Dominick Vaccaro	Nothing NextUI-only found	https://github.com/dominickvaccaro/nextui-virtual-jaguar
+Should run as it is	Not tried yet	Kino	Tool	Media	v1.3.1	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-kino-pak
+Should run as it is	Not tried yet	Kyaraben	Tool	ROM Management	v0.1.11	fnune	Nothing NextUI-only found	https://github.com/fnune/kyaraben
+Should run as it is	Not tried yet	LGPT	Tool	Media	v1.6.0-bacon20-nextui.2	Marc Nostromo (original), djdiskmachine (fork), tg5040 port	Nothing NextUI-only found	https://github.com/realBytewav/lgpt-pak
+Should run as it is	Not tried yet	MEGADUCK	Emulator	Emulators	v1.0.1	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-megaduck-pak
+Should run as it is	Not tried yet	MeshClient	Tool	Miscellaneous Tools	v2.79.0	mcereal	Nothing NextUI-only found	https://github.com/mcereal/mesh-client
+Should run as it is	Not tried yet	MKXPZ	Emulator	Emulators	v0.6.7	KrutzOtrem	Nothing NextUI-only found	https://github.com/KrutzOtrem/nextui-mkxpz
+Should run as it is	Opens, tried with NX Compat on	Mono	Tool	Media	v1.9.5	berckan	Nothing NextUI-only found	https://github.com/Berckan/mono
+Should run as it is	Not tried yet	Moonlight	Tool	Streaming Game Clients	0.4.0	josegonzalez	Nothing NextUI-only found	https://github.com/josegonzalez/trimui-brick-moonlight-pak
+Should run as it is	Not tried yet	Musicdisk	Tool	Media	v0.2.0	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-musicdisk-pak
+Should run as it is	Not tried yet	NEOCD	Emulator	Emulators	v1.0.0	TSOLfan	Nothing NextUI-only found	https://github.com/tsolfan/neocd_libretro-nextui
+Should run as it is	Opens, tried with NX Compat on	NothingClock	Tool	Miscellaneous Tools	v0.1.1	Lin0u0	Nothing NextUI-only found	https://github.com/Lin0u0/NextUI-NothingClock-Pak
+Should run as it is	Not tried yet	O2	Emulator	Emulators	v1.0.0	TSOLfan	Nothing NextUI-only found	https://github.com/tsolfan/libretro-o2em-nextui
+Should run as it is	Not tried yet	Overlays	Tool	Miscellaneous Tools	v0.1.1	zolek86	Nothing NextUI-only found	https://github.com/zolek86/NextUI-Overlays
+Should run as it is	Not tried yet	Paws	Tool	Miscellaneous Tools	v1.0.0	KrutzOtrem	Nothing NextUI-only found	https://github.com/KrutzOtrem/Paws
+Should run as it is	Not tried yet	Pocket Controller	Tool	Miscellaneous Tools	v0.3.0	fnune	Nothing NextUI-only found	https://github.com/fnune/pocket-controller
+Should run as it is	Not tried yet	Pocket Tunnel	Tool	System	v0.1.0	fnune	Nothing NextUI-only found	https://github.com/fnune/pocket-tunnel
+Should run as it is	Not tried yet	PSP-DEADSTATION-PORTABLE	Emulator	Emulators	1.3.2	tyrannotorus	Nothing NextUI-only found	https://github.com/tyrannotorus/emulator-deadstation-portable
+Should run as it is	Opens, tried with NX Compat on	RaceSlate	Tool	Miscellaneous Tools	v0.1.0	Lin0u0	Nothing NextUI-only found	https://github.com/Lin0u0/nextui-raceslate-pak
+Should run as it is	Not tried yet	RepeatNow	Tool	Miscellaneous Tools	v0.1.0	Lin0u0	Nothing NextUI-only found	https://github.com/Lin0u0/NextUI-RepeatNow-Pak
+Should run as it is	Not tried yet	Rockbox	Tool	Media	4.0.92	IncognitoMan	Nothing NextUI-only found	https://github.com/IncognitoMan/rockbox
+Should run as it is	Not tried yet	SATURN	Emulator	Emulators	v0.4.0 build 2	elderica	Nothing NextUI-only found	https://github.com/elderica/yabadabadoo-nextui
+Should run as it is	Not tried yet	ScummVM	Emulator	Emulators	0.3.0	Cuteseal	Nothing NextUI-only found	https://github.com/laesetuc/minui-scummvm
+Should run as it is	Not tried yet	SCUMMVMSA	Emulator	Emulators	v1.0.2	Helaas	Nothing NextUI-only found	https://github.com/Helaas/nextui-scummvm-standalone-pak
+Should run as it is	Opens, tried with NX Compat on	SDLReader	Tool	Media	v2.5.3	Helaas	Nothing NextUI-only found	https://github.com/Helaas/SDLReader-brick
+Should run as it is	Not tried yet	SGX	Emulator	Emulators	v1.0.0	TSOLfan	Nothing NextUI-only found	https://github.com/tsolfan/beetle-supergrafx-libretro-nextui
+Should run as it is	Not tried yet	SMSU	Emulator	Emulators	v1.1.1	SkyZ0ro	Nothing NextUI-only found	https://github.com/SkyZ0ro/Trimui-Brick-GMD
+Should run as it is	Opens, tried with NX Compat on	Speed	Tool	Miscellaneous Tools	v1.2.0	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-speed-pak
+Should run as it is	Not tried yet	SS	Emulator	Emulators	1.9.1	SouthwestDivineFist	Nothing NextUI-only found	https://github.com/SouthwestDivineFist/SS-pak
+Should run as it is	Not tried yet	Storiies	Tool	Media	v1.0.4	pcorbel	Nothing NextUI-only found	https://github.com/pcorbel/storiies
+Should run as it is	Not tried yet	SUPERVISION	Emulator	Emulators	v1.0.0	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-supervision-pak
+Should run as it is	Not tried yet	TIC	Emulator	Emulators	0.5.0	Alex Mayer	Nothing NextUI-only found	https://github.com/amayer5125/nextui-tic-80-pak
+Should run as it is	Not tried yet	Twill Studio	Tool	Media/Miscellaneous Tools	v0.9.7	Liminal Kid	Nothing NextUI-only found	https://github.com/LiminalKid/TwillStudio
+Should run as it is	Not tried yet	VECTREX	Emulator	Emulators	v1.0.0	evolver79	Nothing NextUI-only found	https://github.com/evolver79/nextui-vectrex-pak
+Should run as it is	Not tried yet	WASM	Emulator	Emulators	0.2.0	Alex Mayer	Nothing NextUI-only found	https://github.com/amayer5125/nextui-wasm-4-pak
+Should run as it is	Not tried yet	WeRead	Tool	Media	v0.1.12	Lin0u0	Nothing NextUI-only found	https://github.com/Lin0u0/TrimUI-WeRead
+Should run as it is	Not tried yet	YouTube Subs	Tool	Media/Miscellaneous Tools	v1.0.0	TheProductAgency	Nothing NextUI-only found	https://github.com/TheProductAgency/nextui-youtube-subs
+Should run as it is	Not tried yet	ZQUEST	Emulator	Emulators	v1.0.0	Cobalt	Nothing NextUI-only found	https://github.com/cobaltgit/Zelda-Classic-MinUI
+Already built in	Not tried yet	Another Cheat Downloader	Tool	ROM Management	v1.0.0	ExpandedPlum	Xtras > Cheat Database	https://github.com/ExpandedPlum/another-nextui-cheat-downloader
+Already built in	Not tried yet	Artwork Scraper	Tool	ROM Management/Media	0.11.0	josegonzalez	NX Redux Artwork Manager tool	https://github.com/josegonzalez/minui-artwork-scraper-pak
+Already built in	Not tried yet	Cheat Downloader Offline	Tool	ROM Management	v1.7.0	nborodikhin	Xtras > Cheat Database	https://github.com/nborodikhin/nextui-cheat-downloader-alt
+Already built in	Not tried yet	DC	Emulator	Emulators	0.6.5	josegonzalez	Built-in DC.pak; the built-in one wins if the names are the same	https://github.com/josegonzalez/minui-dreamcast-pak
+Already built in	Not tried yet	Gallery	Tool	Media	0.5.0	josegonzalez	NX Redux Image Viewer tool	https://github.com/josegonzalez/minui-gallery-pak
+Already built in	Not tried yet	Gen1Recomp	Tool	Ports	v0.4.5	Carroarmato0	Xtras > Pokemon Gen1Recomp++	https://github.com/carroarmato0/NextUI-Gen1Recomp-Pak
+Already built in	Not tried yet	GPGX	Emulator	Emulators	v1.1.0	Helaas	Built-in GPGX.pak; the built-in one wins if the names are the same	https://github.com/Helaas/nextui-gppx-pak
+Already built in	Not tried yet	Media Player	Tool	Media	0.2.1	josegonzalez	NX Redux Media Player tool; the built-in one wins if the names are the same	https://github.com/josegonzalez/trimui-brick-media-player-pak
+Already built in	Opens, if its folder is called Music Player Scrobbler.pak	Music Player	Tool	Media	0.4.2	ExpandedPlum	NX Redux Music Player tool and music widget; the built-in one wins if the names are the same. Community extras: Last.fm scrobbling	https://github.com/ExpandedPlum/trimui-brick-music-player-with-scrobbling-pak
+Already built in	Not tried yet	Music Player	Tool	Media	v1.20.0	nborodikhin	NX Redux Music Player tool and music widget; the built-in one wins if the names are the same. Community extras: internet radio, playlists	https://github.com/nborodikhin/nextui-music-player
+Already built in	Not tried yet	N64	Emulator	Emulators	0.9.0	josegonzalez	Built-in N64.pak; the built-in one wins if the names are the same	https://github.com/josegonzalez/minui-n64-pak
+Already built in	Not tried yet	NDS	Emulator	Emulators	0.15.3	josegonzalez	Built-in NDS.pak (DraStic); the built-in one wins if the names are the same	https://github.com/josegonzalez/minui-nintendo-ds-pak
+Already built in	Not tried yet	Netplay	Tool	Miscellaneous Tools	v1.3.1	bmpriest	NX Redux built-in netplay (netplay.elf, in-game menu)	https://github.com/bmpriest/retro-netplay
+Already built in	Not tried yet	PICO	Emulator	Emulators	0.13.0	josegonzalez	Built-in P8.pak and Xtras > Splore	https://github.com/josegonzalez/minui-pico-8-pak
+Already built in	Not tried yet	PORTS	Emulator	Emulators/Ports	2.15.0	ben16w	Xtras > PortMaster	https://github.com/ben16w/minui-portmaster
+Already built in	Not tried yet	PSP	Emulator	Emulators	7.0.0	ben16w	Built-in PSP.pak (PPSSPP core); the built-in one wins if the names are the same	https://github.com/ben16w/minui-psp
+Already built in	Not tried yet	Screenshot Monitor	Tool	Media	0.10.1	josegonzalez	NX Redux screenshot and screen-recorder hotkeys	https://github.com/josegonzalez/minui-screenshot-monitor-pak
+Already built in	Not tried yet	Screenshots	Tool	Media	v0.2.7	mikecosentino	NX Redux Image Viewer tool	https://github.com/mikecosentino/Screenshots
+Already built in	Not tried yet	WSC	Emulator	Emulators	v1.0.0	alecrem	Built-in WSC.pak; the built-in one wins if the names are the same	https://github.com/alecrem/Trimui-Brick-WSC
+Should run in part	Not tried yet	Audiobookshelf	Tool	Media	0.4.1	ExpandedPlum	Wants to be called by NextUI's launcher: post-launch.d, pre-launch.d, pre-sleep.d; looks at NextUI's address (/bin/nextval.elf, /res/font.ttf)	https://github.com/ExpandedPlum/ABS-NextUi
+Should run in part	Not tried yet	Auto Power Off	Tool	System	v1.1.0	lmerriam	Wants to be called by NextUI's launcher: post-resume.d, pre-sleep.d; looks at NextUI's address	https://github.com/lmerriam/nextui-auto-power-off
+Should run in part	Not tried yet	Immich Sync	Tool	Media/Miscellaneous Tools	v1.3.0	amn-96	Wants to be called by NextUI's launcher: post-launch.d, post-resume.d, pre-launch.d, pre-sleep.d; looks at NextUI's address (/bin/suspend); starts something when the console starts (boot.d)	https://github.com/amn-96/nextui-immich-screenshot-sync
+Should run in part	Not tried yet	Lodor	Tool	ROM Management	1.0.0-alpha1	lodordev	Wants to be called by NextUI's launcher: post-launch.d, pre-launch.d; writes in the BPreplay font; starts something when the console starts (boot.d)	https://github.com/lodordev/lodor-nextui
+Should run in part	Not tried yet	Shortcuts	Tool	Customization	v2.3.0	Helaas	Wants to be called by NextUI's launcher: post-launch.d; looks at NextUI's address (/res/font.ttf)	https://github.com/Helaas/nextui-shortcuts-pak
+Leave it out	Not tried yet	Startup Speeder Upper	Tool	System	1.1.0	pvaibhav	Rebuilds the way the console starts and expects NextUI there	https://github.com/pvaibhav/nextui-startup-speeder-upper-pak
+Leave it out	Not tried yet	Updater	Tool	System	0.8.2	LanderN	Installs NextUI over NX Redux. NX Redux has an updater already	https://github.com/LoveRetro/nextui-updater-pak

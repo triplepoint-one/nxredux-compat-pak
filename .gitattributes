@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.otf binary
+lists/*.tsv -whitespace
+docs/** linguist-documentation
+tests/example-paks/** linguist-documentation

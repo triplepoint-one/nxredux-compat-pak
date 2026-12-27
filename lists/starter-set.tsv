@@ -1,0 +1,26 @@
+# A first set of paks for an NX Redux card, taken from NextUI's Pak Store on 11 December 2026.
+# tools/fetch-paks.sh downloads each one from its author's release and compares the checksum.
+# Add or drop lines as you like. The columns are separated by tabs.
+# kind	name	version	wants	sha256	url	games folder
+tool	Trimpod Classic	v1.1.1	NX Compat	5e0884cf6e9d98e70263ad5f322339502acca3f442af1e32f1f0ff6b616a3b5b	https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak/releases/download/v1.1.1/Trimpod.pak.zip	-
+tool	Mono	v1.9.5	-	c3d11a0428129d1ecbfb224efe5b05f08205b9847a82aeb30ca8eb40bb283fdc	https://github.com/Berckan/mono/releases/download/v1.9.5/mono-release.zip	-
+tool	Boombrick	v0.7.1	-	f57043a706c3b0f278aa9eba37ad6026a8867263d73c031b5b53e669354a89ee	https://github.com/ujjwal313/boombrick/releases/download/v0.7.1/Boombrick-PakStore.zip	-
+tool	Music Player Scrobbler	0.4.2	-	c797147c3f54f915d8d5d3b1a262e16a347f500cb2ff3383452768a6aa26e887	https://github.com/ExpandedPlum/trimui-brick-music-player-with-scrobbling-pak/releases/download/0.4.2/Music.Player.pak.zip	-
+tool	RaceSlate	v0.1.0	-	04be60cbe4bbd7c5b0c5df5a7f6a5943f288f2bc84ea36034872a3341807e2b4	https://github.com/Lin0u0/nextui-raceslate-pak/releases/download/v0.1.0/RaceSlate.pak.zip	-
+tool	NothingClock	v0.1.1	-	c9a526783bd161eaf416383ec0a06cb3a98f05eb8d5dfdc12ce13a8c124a0a22	https://github.com/Lin0u0/NextUI-NothingClock-Pak/releases/download/v0.1.1/NothingClock.pakz	-
+tool	Nimbus	v1.2.0	NX Compat	fa14a1a0ee9cfbdcf18e8b61fb004d8e992bd9771428b65c1d0a1a8a1771033c	https://github.com/ericreinsmidt/nextui-nimbus/releases/download/v1.2.0/Nimbus.tg5040.pak.zip	-
+tool	NextFeed	v1.3.0	NX Compat	59a5b0fd343596f8dcfe497584379896f8a8336e2b772b842416fa7da787cb33	https://github.com/ericreinsmidt/nextui-rss-reader/releases/download/v1.3.0/NextFeed.tg5040.pak.zip	-
+tool	Speed	v1.2.0	-	203c5bd9cdf7bcc051192ac4e98bc814f7e7bc61cbc6d9452c774595f478f6ad	https://github.com/evolver79/nextui-speed-pak/releases/download/v1.2.0/Speed.pak.zip	-
+tool	Aesthetics	v1.1.0	NX Compat	484acf049d4174496c625d46aa3beb48e67401b6fb71f6d02424cd2c0b2f9381	https://github.com/redria7/nextui-aesthetics/releases/download/v1.1.0/Aesthetics.pak.zip	-
+tool	Fontleroy	v0.2.0	NX Compat	bf9fd5686055affa2df3647f6a05427e1b20d483bd7f65ccd5901851ae8531ce	https://github.com/ericreinsmidt/nextui-fontleroy/releases/download/v0.2.0/Fontleroy.tg5040.pak.zip	-
+tool	Shaper	v1.0.1	NX Compat	9758a70b4c48b21b481b9af628e82478d5f3f1b1ff17e073272e88b571d05050	https://github.com/icoreee/nextui-shaper-pak/releases/download/v1.0.1/Shaper.pak.zip	-
+tool	Cloud Backups	2.0.2	NX Compat	02d99fde88920cf42745fe353cdfa15160abf20d027e48380b51a3e2d911fec5	https://github.com/ben16w/minui-cloud-backups/releases/download/2.0.2/Cloud.Backups.pak.zip	-
+tool	Tailscale	2.0.0	NX Compat	c4d202fb99f0ab156b17596ba42d26dafb9358a8ce91e7361e6f399f49cd8e20	https://github.com/ben16w/minui-tailscale/releases/download/2.0.0/Tailscale.pak.zip	-
+tool	Central Scrutinizer	v0.3.0	NX Compat	e3b6f0028ca5d31dcb1ba638829359ecf179facf409cab76f0a0b08688d88ee5	https://github.com/Helaas/nextui-CentralScrutinizer-pak/releases/download/v0.3.0/Central.Scrutinizer.pak.zip	-
+tool	Brick Controller	v1.2.0	NX Compat	e8861aa724eaab67d8c244ab9249bd02ce4c06db3bb1227f2e5d0e9128cfe6f9	https://github.com/aaaldo/brick-controller/releases/download/v1.2.0/Brick.Controller.pak.zip	-
+tool	Moonlight	v0.1.0	NX Compat	8301c56cc00d422f21e2da9835c9d22c13a5b68449c8878ff026e3b81f7fb4ae	https://github.com/richieszemeredi/nextui-moonlight-pak/releases/download/v0.1.0/Moonlight.pakz	-
+tool	SDLReader	v2.5.3	-	6b532baddc95eca18277514b27f41c72bcc2ab24a97864e08bf0afa07452d02e	https://github.com/Helaas/SDLReader-brick/releases/download/v2.5.3/SDLReader.pak.zip	-
+emu	GW	v1.0.3	-	52a8198fd09fe065bae9aa599c06648ff5fba492335b9289254eb140479d35f6	https://github.com/pawndev/Game-Watch-NextUI/releases/download/v1.0.3/GW.pakz	Game & Watch (GW)
+emu	NEOCD	v1.0.0	-	776b7814f7480e0f7951c9b3e13d96babed59921fcf37cd5ca6798c261b6ddc9	https://github.com/tsolfan/neocd_libretro-nextui/releases/download/v1.0.0/NEOCD.pakz	Neo Geo CD (NEOCD)
+emu	SCUMMVMSA	v1.0.2	-	7c1f71e552d14e401f8190546959e035d15826c2562fd3d493da60ccc87b4dc7	https://github.com/Helaas/nextui-scummvm-standalone-pak/releases/download/v1.0.2/SCUMMVMSA.pak.zip	ScummVM (SCUMMVMSA)
+emu	VECTREX	v1.0.0	-	a28987ec6663e7744e3df6dce91d3012cf30bb067c31fb03dc78012f11aef842	https://github.com/evolver79/nextui-vectrex-pak/releases/download/v1.0.0/VECTREX.pak.zip	Vectrex (VECTREX)
