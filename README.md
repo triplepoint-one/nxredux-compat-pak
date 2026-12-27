@@ -11,6 +11,8 @@ People have made more than 150 add-ons for this console. They call them paks, an
 |---|---|---|---|---|
 | 1.0.0, 28 December 2026 | TrimUI Brick Pro with NX Redux 2.5.1 | A computer that can read its SD card | [GPL-3.0](LICENSE) | Tested on my Brick Pro. [What I tried](docs/limits.md) |
 
+https://github.com/user-attachments/assets/089d8701-9cf9-4532-ab48-7a653fb6d86a
+
 <p align="center">
   <img src="docs/media/01-four-paks-four-answers.gif" alt="A terminal checks four invented paks. One is already built in, one should run with NX Compat, one runs in part and one runs as it is" width="880">
 </p>
@@ -112,7 +114,7 @@ These people did the hard parts. I moved a few signposts.
 | Mohammad Syuhada ([@mohammadsyuhada](https://github.com/mohammadsyuhada)) and everybody behind [NX Redux](https://github.com/nx-redux) | The system all of this runs on |
 | [LoveRetro](https://github.com/LoveRetro) and everybody behind [NextUI](https://github.com/LoveRetro/NextUI) | The home of the paks, and two of the four small files |
 | Shaun Inman ([@shauninman](https://github.com/shauninman)) | [MinUI](https://github.com/shauninman/MinUI), where both of them began |
-| [Adin Walls](https://www.youtube.com/@adinwalls) on YouTube | [The video](https://youtu.be/xA9XntRZfr4) that got me hooked. Not to blame for anything that came after |
+| Adin Walls ([@adinwalls](https://github.com/adinwalls)) on [YouTube](https://www.youtube.com/@adinwalls) | [The video](https://youtu.be/xA9XntRZfr4) that got me hooked. Not to blame for anything that came after |
 | The authors of the 155 paks | Evenings they could have spent playing. [The list](docs/compatibility.md) has their names |
 | George Triantafyllakos | BPreplay, the font many paks write in |
 | Alfredo Marco Pradil ([@marcologous](https://github.com/marcologous)) | [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk), the lettering in the banner |
