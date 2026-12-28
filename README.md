@@ -13,10 +13,23 @@ People have made more than 150 add-ons for this console. They call them paks, an
 
 https://github.com/user-attachments/assets/089d8701-9cf9-4532-ab48-7a653fb6d86a
 
+## Marquee features
+
+One thing I made, and a few by other people that moved in once the door was open.
+
 <p align="center">
-  <img src="docs/media/01-four-paks-four-answers.gif" alt="A terminal checks four invented paks. One is already built in, one should run with NX Compat, one runs in part and one runs as it is" width="880">
+  <img src="docs/media/05-press-a-once.gif" alt="On the console, the Tailscale pak is opened and closes at once. Then NX Compat is opened and says NX Compat on. Tailscale is opened again and stays, with its two settings" width="880">
 </p>
-<p align="center"><em>It has an opinion on every pak before you copy it. These four are made up.</em></p>
+<p align="center"><strong><a href="docs/features.md#the-paks-find-their-files">Press A once</a></strong>. Tailscale opens, finds nothing it knows and leaves. One press on NX Compat later, it stays. The Tailscale pak is by <a href="https://github.com/ben16w">ben16w</a>.</p>
+
+| | |
+|---|---|
+| ![The Tools page of NX Redux, a long list of tools from Aesthetics to Xtras](docs/media/06-tools.gif) | ![Boombrick shows five invented albums, then plays a song of the Room Tone Orchestra with its cover](docs/media/07-boombrick.gif) |
+| **[A Tools page with something in it](docs/starter-set.md)**. One script gets you 22 paks. | **[Music with covers](docs/starter-set.md#music)**. Boombrick, by [@ujjwal313](https://github.com/ujjwal313). |
+| ![Trimpod Classic on a green screen: a list of invented bands, their songs, and one of them playing with little bars](docs/media/08-trimpod-classic.gif) | ![NothingClock shows the time in dots, then the weather in Portland, then a stopwatch](docs/media/09-clock.gif) |
+| **[Music like it's 2005](docs/starter-set.md#music)**. Trimpod Classic, by [@tyrannotorus](https://github.com/tyrannotorus). The bands are invented, sadly. | **[A clock made of dots](docs/starter-set.md#good-to-know)**. NothingClock, by [@Lin0u0](https://github.com/Lin0u0). |
+| ![SDLReader opens an e-book called The Manual Nobody Read and turns its pages](docs/media/10-reader.gif) | ![The options of a PSP game: frame skipping, then a page called Hacks with two more settings](docs/media/11-heavy-games.gif) |
+| **[Books and comics](docs/starter-set.md#good-to-know)**. SDLReader, by [@Helaas](https://github.com/Helaas). | **[Heavy games](docs/heavy-games.md)**. The switches that helped on mine, and where they hide. |
 
 ## What it does
 
@@ -34,6 +47,11 @@ https://github.com/user-attachments/assets/089d8701-9cf9-4532-ab48-7a653fb6d86a
 **Turn it on and forget about it.** It's still there after a restart. It should survive an NX Redux update as well, but so far only my pretend card has been through one.
 
 **Not sure about a pak? Ask first.** There's a little checker for your computer. Show it a pak and it says whether that's going to work, and what's in the way if it isn't.
+
+<p align="center">
+  <img src="docs/media/01-four-paks-four-answers.gif" alt="A terminal checks four invented paks. One is already built in, one should run with NX Compat, one runs in part and one runs as it is" width="880">
+</p>
+<p align="center"><em>Four made-up paks, four straight answers.</em></p>
 
 **Or don't bother, I've sorted all 155.** [The list](docs/compatibility.md) says which ones should just run, which ones want NX Compat, and which two to leave where they are. 21 of them I've opened on the real thing.
 
